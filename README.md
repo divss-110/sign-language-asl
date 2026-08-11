@@ -1,4 +1,4 @@
-# 🤟 Sign Language Alphabet Recognition Using CNN and MediaPipe
+# Sign Language Alphabet Recognition Using CNN and MediaPipe
 
 **A Research Project — NIT Sikkim**
 
@@ -11,7 +11,7 @@ Recognise American Sign Language (ASL) alphabets (A–Z, static letters) in real
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 sign-language-asl/
@@ -31,7 +31,7 @@ sign-language-asl/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone & install
 
@@ -91,7 +91,7 @@ Open the full interactive notebook in Colab (includes dataset download, EDA, tra
 
 ---
 
-## 🧠 Methodology
+## Methodology
 
 ### Feature Extraction
 MediaPipe Hands detects **21 landmarks** on the hand. Each landmark provides normalised `(x, y)` coordinates, giving a compact **42-dimensional feature vector** that is background-invariant and scale-invariant.
@@ -122,7 +122,7 @@ Input(64,64,3)
 
 ---
 
-## 📊 Results
+## Results
 
 | Model | Test Accuracy |
 |---|---|
@@ -131,7 +131,7 @@ Input(64,64,3)
 
 ---
 
-## 📚 Related Work
+## Related Work
 
 | Paper | Method | Accuracy |
 |---|---|---|
@@ -142,7 +142,7 @@ Input(64,64,3)
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - **J** and **Z** excluded (require motion / temporal modelling)
 - Single-hand gestures only
@@ -150,13 +150,13 @@ Input(64,64,3)
 
 ---
 
-## 📄 License
+## License
 
 MIT License — feel free to use and adapt with attribution.
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - [Google MediaPipe](https://mediapipe.dev/) for hand landmark detection
 - [Kaggle ASL Alphabet dataset](https://www.kaggle.com/datasets/grassknoted/asl-alphabet) by grassknoted
